@@ -1,0 +1,27 @@
+L1	pass	evidence/play.png	dusk sky, rust/ochre/sea-green blocks with window grids, cranes, lamps; cruiser navy+white with light bar (figures.png); windows ramp per block in draw3D
+L2	pass	evidence/nearest-game.txt	values only; original town, names and models
+L3	pass	evidence/drive.png	chase cam behind car; closer cam on foot (play.png)
+F1	pass	evidence/drive.png	Jolt WheeledVehicleController, 4 types, auto gearbox (gear shown), handbrake on Space
+F2	pass	index.html enterCar/exitCar	probe: walked to car, E entered (event enter)
+F3	pass	evidence/play.png	grid city, docks with containers and cranes, park ramps, quay ramp
+F4	pass	evidence/turn.png	traffic follows right-hand lanes; seen driving in shots
+F5	pass	evidence/cops.png	probe: 3 cruisers spawned at heat 55, closed 125m->3m, busted after 2.5s pinned
+F6	pass	index.html startJob/endJob	probe: 6 jobs, timers 58s->30-45s, heat rate ramps, paid, win at $5,876
+F7	pass	evidence/drive.png	cash, heat, busts, job, speedo, minimap
+S1	pass	evidence/drive.png	Jolt physics drives every car
+S2	pass	evidence/play.png	8x8 block city
+S3	pass	evidence/cops.png	heat and cruisers
+S4	pass	index.html startJob	pay-phone jobs, thin stand-in
+M1	pass	evidence/play.png	start beside your sedan (street name not shown)
+M2	pass	index.html playStep	prompt 'E  Get in your car' seen in probe
+M3	not_assessed	-	suspension lean is a feel item: needs a person's play
+M4	pass	evidence/play.png	green phone beacons on minimap
+M5	pass	index.html startJob	probe: ring loads parcel, blue ring + timer
+M6	pass	index.html playStep	heat 0->9 over 10s on job 1
+M7	pass	index.html endJob	toast +$ and chime
+C1	pass	config.js	parcel_heat 0.9/s, 58s timer on job 1
+C2	pass	config.js	ramp per job; cop per 25 heat, max 4
+C3	pass	index.html playStep	crash/jack heat
+C4	pass	evidence/cops.png	busted after 2.5s pinned, 30% fine
+C5	pass	index.html busted	over scene at max_busts
+C6	pass	index.html playStep	drain after 4s with no cop within 70m

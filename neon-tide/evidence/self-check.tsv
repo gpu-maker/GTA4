@@ -1,0 +1,51 @@
+time	2026-12-16 01:40:10
+keep	lines	0	pinned	0
+checklist	L1	unlisted	-	Look: low-poly 3D at dusk. Teal harbor water, rust, ochre and sea-green blocks with lit window grids, sodium-orange street lamps, white dock cranes. Patrol cruisers are navy and white with a red/blue light bar. Signature detail: the town's windows glow on, block by block, as the run goes on. Every figure modelled, never emoji. *(provisional)*	
+checklist	L2	unlisted	-	References: the open-world driving genre (values only: chase-cam distance, a city of ~8x8 blocks, 3-strike fail). No layout, names or art from any one game. *(guessed)*	
+checklist	L3	unlisted	-	View: 3D · Camera: chase camera behind and above the car; closer behind the runner on foot.	
+checklist	F1	unlisted	-	Jolt WheeledVehicleController cars (sedan, van, coupe, cruiser) with suspension, auto gearbox, handbrake	
+checklist	F2	unlisted	-	On-foot runner; get in / out of any car	
+checklist	F3	unlisted	-	Procedural harbor grid city with docks, cranes, ramps and lit windows	
+checklist	F4	unlisted	-	AI traffic driving lanes	
+checklist	F5	unlisted	-	Heat meter, Harbor Patrol cruisers that chase and pin, busted rule	
+checklist	F6	unlisted	-	Pay-phone courier jobs with timer and ramping difficulty	
+checklist	F7	unlisted	-	HUD: cash, heat, busts, timer, speed, minimap	
+checklist	S1	unlisted	-	driving physics (Jolt) · in the slice	
+checklist	S2	unlisted	-	open city · in the slice	
+checklist	S3	unlisted	-	police / heat · in the slice	
+checklist	S4	unlisted	-	missions · thin stand-in	
+checklist	M1	unlisted	-	You stand by a parked sedan on Quay Street.	
+checklist	M2	unlisted	-	"E: take car" shows.	
+checklist	M3	unlisted	-	You get in; the car leans on Jolt springs as you pull off.	
+checklist	M4	unlisted	-	A green beacon on the minimap marks a pay phone two blocks away.	
+checklist	M5	unlisted	-	Drive into its ring: a parcel is loaded, a blue drop ring appears and a timer starts.	
+checklist	M6	unlisted	-	The heat bar starts creeping up.	
+checklist	M7	unlisted	-	You make the drop and see the cash land.	
+checklist	C1	unlisted	-	Job 1 is gentle (low heat rate, roomy timer).	
+checklist	C2	unlisted	-	From job 2 the parcel's heat rate rises and the timer tightens; at 25 heat the first cruiser spawns and chases, another every 25 heat (max 4).	
+checklist	C3	unlisted	-	Crashing into traffic or a cruiser, or jacking a car in sight of a cop, spikes heat.	
+checklist	C4	unlisted	-	If a cruiser keeps you pinned (slow, near a cop) for 2.5 s you are BUSTED: lose 30% of your cash and the parcel.	
+checklist	C5	unlisted	-	Three busts ends the run.	
+checklist	C6	unlisted	-	Losing the cops (no cruiser within 70 m for 4 s) lets heat drain.	
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+browser	HeadlessChrome/158.0.0.0
+console	play	1990	[.WebGL-0x391c00349400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+scene	play	0	title
+scene	play	1	play
+nonfinite	play	59	copDist	Infinity
+digits	log	20px "Trebuchet MS", "Segoe UI", sans-serif	proportional	4.785
+digits	log	bold 34px "Trebuchet MS", "Segoe UI", sans-serif	proportional	8.334
+digits	log	16px "Trebuchet MS", "Segoe UI", sans-serif	proportional	3.828
+measure	step-time	play	0.502	12.700	554
+lane	play	stop	9.2	1181
+console	play	0	[.WebGL-0x391c00349400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	play	0	[.WebGL-0x391c00349400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+uncaught	play	0
+text	play	canvas	39,31,81,64	49.5	16.31	inside	$0
+text	play	canvas	209,43,302,61	24.0	13.74	inside	goal $5,000
+text	play	canvas	39,93,81,105	24.0	19.89	inside	HEAT
+text	play	canvas	165,126,203,138	22.5	13.74	inside	busts
+text	play	canvas	473,38,808,58	28.5	16.57	inside	Find a green pay phone to take a job
+screen	play	drawn
+shot	play	prototypes/harbor-heat/evidence/play.png
+responds	changed	64
